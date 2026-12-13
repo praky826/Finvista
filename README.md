@@ -1,6 +1,6 @@
 # 📊 FINVISTA
 
-**FINVISTA** is a comprehensive, modular financial analytics platform tailored for granular tracking of both **Personal** and **Business** finances. Designed with a modern tech stack and decoupled architecture, FINVISTA provides automated metric recaluation, intelligent alerts, and dynamic dashboards to give users complete control over their financial health.
+**FINVISTA** is a comprehensive, modular financial analytics platform tailored for granular tracking of both **Personal** and **Business** finances. Designed with a modern tech stack and decoupled architecture, FINVISTA provides automated metric recalcultion, intelligent alerts, and dynamic dashboards to give users complete control over their financial health.
 
 ---
 
